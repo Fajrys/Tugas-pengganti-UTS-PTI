@@ -26,3 +26,20 @@
    ```bash
    git clone [https://github.com/Fajrys/Tugas-pengganti-UTS-PTI.git](https://github.com/Fajrys/Tugas-pengganti-UTS-PTI.git)
    cd Tugas-pengganti-UTS-PTI
+2. **Install PHP mennggunakan composer:**
+    ```bash 
+   composer install
+3. **Konvigurasi file .env dan generate application key:**
+    ```bash 
+    cp .env.example .env
+    php artisan key:generate
+4. **Jalankan tabel dan seeder:**
+    ```bash
+    php artisan migrate --seed
+5. **Jalankan server Lokal:**
+    ```bash
+    php artisan serve
+6.**Akses aplikasi melalui browser di http://127.0.0.1:8000 dan login:**
+```bash
+    email: admin@laundry.com
+    Password: Password123
