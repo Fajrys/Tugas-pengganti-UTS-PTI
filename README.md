@@ -2,7 +2,7 @@
 
 ## Anggota Kelompok
 1. **Fajry Shafwan Harahap** (NIM: 10124138)
-2. **Daffa** (NIM: )
+2. **Muhammad Daffa Aditya Pratama** (NIM: 10124140 )
 
 ## Deskripsi Aplikasi
 **Sistem Pendataan Laundry** adalah aplikasi berbasis web yang dirancang untuk mempermudah pengelolaan operasional harian usaha laundry kiloan. Aplikasi ini menggantikan pencatatan manual dengan sistem terintegrasi untuk mengelola data pelanggan, jenis layanan, transaksi pesanan (termasuk perhitungan total harga otomatis berdasarkan berat cucian), serta pencatatan status pembayaran.
